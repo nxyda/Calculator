@@ -4,7 +4,7 @@ public class Cos extends Node {
     Cos(Node arg) {
         this.arg = arg;
     }
-
+//
     @Override
     double evaluate() {
         return Math.cos(arg.evaluate());
